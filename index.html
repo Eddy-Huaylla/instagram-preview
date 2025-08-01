@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram Preview</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 300px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .card-content {
+      padding: 1rem;
+    }
+
+    .card-content p {
+      font-size: 0.9rem;
+      color: #333;
+      margin: 0.5rem 0;
+    }
+
+    .cta {
+      color: #0056cc;
+      font-weight: bold;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .cta:hover {
+      text-decoration: underline;
+    }
+
+    .username {
+      font-weight: bold;
+      margin-top: 0.5rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .username::before {
+      content: "\f16d";
+      font-family: 'Font Awesome 5 Free';
+      font-weight: 900;
+      margin-right: 0.5rem;
+    }
+  </style>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+  <h2>Revive los mejores momentos</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://dummyimage.com/600x400/000/fff&text=Evento+ICPNA" alt="Evento 1">
+      <div class="card-content">
+        <div class="username">@icpnacultural</div>
+        <p>MICRO (MODUS OPERANDI) Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <a href="#" class="cta">Ver post completo ></a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://dummyimage.com/600x400/000/fff&text=Evento+ICPNA" alt="Evento 2">
+      <div class="card-content">
+        <div class="username">@icpnacultural</div>
+        <p>MICRO (MODUS OPERANDI) Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <a href="#" class="cta">Ver post completo ></a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://dummyimage.com/600x400/000/fff&text=Evento+ICPNA" alt="Evento 3">
+      <div class="card-content">
+        <div class="username">@icpnacultural</div>
+        <p>MICRO (MODUS OPERANDI) Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <a href="#" class="cta">Ver post completo ></a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
